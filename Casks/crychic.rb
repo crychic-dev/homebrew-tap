@@ -6,10 +6,10 @@ class CrychicDownloadStrategy < CurlDownloadStrategy
 end
 
 cask "crychic" do
-  version "0.1.0,2026.1222.162256"
-  sha256 "b0b947a886d76ff752395aa49411beea7d36ec270d2a231c0db5ac18d6dab951"
+  version "0.1.1,2026.1227.92220"
+  sha256 "7ce6fbf66716ef0bc1b10ad44ac4525a8adbf7fc72d94b5f15a42006b7a8e16e"
 
-  url "https://updates.crychic.moe/m/https://github.com/crychic-dev/crychic/releases/download/v0.1.0/crychic-0.1.0-darwin-aarch64.dmg",
+  url "https://updates.crychic.moe/m/https://github.com/crychic-dev/crychic/releases/download/v0.1.1/crychic-0.1.1-darwin-aarch64.dmg",
       using: CrychicDownloadStrategy
   name "Crychic"
   desc "Matrix client"
