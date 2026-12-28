@@ -6,10 +6,10 @@ class CrychicDownloadStrategy < CurlDownloadStrategy
 end
 
 cask "crychic@canary" do
-  version "2026.1228.92752,2026.1228.92752"
-  sha256 "9bb560e8be51a9dccaf4306cc5ad20b2c4e27dd160779710ae8d7107f50589f5"
+  version "2026.1228.134612,2026.1228.134612"
+  sha256 "78ebb4f534476248734fbde7150fec1c40aa1a8e8d418659163742d7b55101c4"
 
-  url "https://updates.crychic.moe/canary/canary-20261228.092752-d7e52d3/crychic-canary-20261228.092752-d7e52d3-darwin-aarch64.dmg",
+  url "https://updates.crychic.moe/canary/canary-20261228.134612-71c0a4b/crychic-canary-20261228.134612-71c0a4b-darwin-aarch64.dmg",
       using: CrychicDownloadStrategy
   name "Crychic"
   desc "Matrix client"
